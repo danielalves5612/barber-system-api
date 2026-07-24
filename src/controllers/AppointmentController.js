@@ -158,7 +158,24 @@ async function store(req, res){
 
 async function index(req, res){
     try{
-        const appointment = await Appointment.findAll({ 
+        const user = await User.findByPk(req.userId)
+
+        if(!user){
+            return res.status(400).json({
+                errors: ["Nenhum usuário encontrado"]
+            })
+        }
+
+        const filtro = {}
+
+        if(user.role === 'cliente'){
+            filtro.cliente_id = user.id
+        }
+
+        const appointment = await Appointment.findAll({
+            where: {
+                filtro
+            },
             attributes: [
                 "id", 
                 "data", 
