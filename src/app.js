@@ -5,6 +5,7 @@ import TokenRoute from "./routes/TokenRoute.js"
 import ServiceRoute from "./routes/ServiceRoute.js"
 import AppointmentRoute from "./routes/AppointmentRoute.js"
 import PhotoRoute from "./routes/PhotoRoute.js"
+import BarberRoute from "./routes/BarberRoute.js"
 import path, { resolve } from 'path'
 import { fileURLToPath } from 'url'
 import ErrorHandler from './middlewares/ErrorHandler.js';
@@ -28,6 +29,7 @@ app.use(TokenRoute)
 app.use(ServiceRoute)
 app.use(AppointmentRoute)
 app.use(PhotoRoute)
+app.use(BarberRoute)
 app.use(ErrorHandler)
 
 
