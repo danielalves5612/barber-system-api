@@ -173,9 +173,7 @@ async function index(req, res){
         }
 
         const appointment = await Appointment.findAll({
-            where: {
-                filtro
-            },
+            where: filtro,
             attributes: [
                 "id", 
                 "data", 
