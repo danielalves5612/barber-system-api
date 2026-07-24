@@ -1,7 +1,7 @@
 import { Router } from "express";
 const router = Router()
-import BarberController from "../controllers/BarberController"
-import LoginRequired from "../middlewares/LoginRequired";
+import BarberController from "../controllers/BarberController.js"
+import LoginRequired from "../middlewares/LoginRequired.js";
 
 router.get("/barbers", LoginRequired, BarberController.index)
 
