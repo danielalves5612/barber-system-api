@@ -1,7 +1,7 @@
-import { Router } from "express";
-const router = Router()
-import TokenController from "../controllers/TokenController.js";
+import { Router } from 'express';
+const router = Router();
+import TokenController from '../controllers/TokenController.js';
 
-router.post("/tokens", TokenController.createToken)
+router.post('/tokens', TokenController.createToken);
 
-export default router
+export default router;
