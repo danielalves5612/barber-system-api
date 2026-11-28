@@ -4,7 +4,8 @@
   "description": "Sistema de gerenciamento para barbearias",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
     "start": "node src/server.js",
     "dev": "nodemon src/server.js"
   },
@@ -24,6 +25,8 @@
     "sequelize": "^6.37.8"
   },
   "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.5.2",
     "nodemon": "^3.1.14",
     "prettier": "^3.10.1",
     "sequelize-cli": "^6.6.5"
